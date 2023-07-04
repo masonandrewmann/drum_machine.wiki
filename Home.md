@@ -4,7 +4,7 @@
 
 ## MIDI Mapping
 
-listens to channel 2
+listens to channel 10
 
 noteOn messages trigger drums
 
